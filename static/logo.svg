@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <linearGradient id="gBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="gGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer arc circle -->
+  <circle cx="108" cy="95" r="78" fill="none" stroke="url(#gBlue)" stroke-width="5"
+    stroke-dasharray="360 130" stroke-dashoffset="-30" stroke-linecap="round"/>
+  <!-- Bar chart - green bar -->
+  <rect x="68" y="78" width="15" height="38" rx="3" fill="#10b981"/>
+  <!-- Bar chart - blue bar -->
+  <rect x="87" y="62" width="15" height="54" rx="3" fill="#3b82f6"/>
+  <!-- Bar chart - purple bar -->
+  <rect x="106" y="50" width="15" height="66" rx="3" fill="url(#gBlue)"/>
+  <!-- Shopping cart body -->
+  <path d="M64 112 L75 112 L84 124 L118 124 L123 112" fill="none"
+    stroke="#1e3a8a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cart left wheel -->
+  <circle cx="87" cy="132" r="6" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+  <!-- Cart right wheel -->
+  <circle cx="115" cy="132" r="6" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+  <!-- Magnifier glass circle -->
+  <circle cx="143" cy="100" r="20" fill="rgba(139,92,246,0.12)" stroke="#8b5cf6" stroke-width="3"/>
+  <!-- Person head in magnifier -->
+  <circle cx="143" cy="94" r="5.5" fill="#8b5cf6"/>
+  <!-- Person body arc in magnifier -->
+  <path d="M132 112 Q143 105 154 112" fill="none" stroke="#8b5cf6"
+    stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Magnifier handle -->
+  <line x1="158" y1="115" x2="170" y2="127" stroke="#1e3a8a" stroke-width="5" stroke-linecap="round"/>
+  <!-- Decorative blue dots -->
+  <circle cx="50" cy="65" r="5" fill="#3b82f6"/>
+  <circle cx="44" cy="80" r="3.5" fill="#3b82f6" opacity="0.6"/>
+  <circle cx="46" cy="96" r="2.5" fill="#3b82f6" opacity="0.35"/>
+</svg>

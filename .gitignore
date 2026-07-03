@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.env
+env/
+
+# Data files (generated at runtime)
+ecommerce_data.csv
+rfm_segments.csv
+rfm_scores.csv
+
+# Charts (generated at runtime)
+chart1_*.png
+chart2_*.png
+chart3_*.png
+chart4_*.png
+rfm_dashboard.png
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Flask
+instance/
+*.log
